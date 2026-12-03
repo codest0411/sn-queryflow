@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #0b0a09;
+  --bg-carbon: #13110f;
+  --bg-elevated: #1a1714;
+  --border-warm: #2b2520;
+  --accent-amber: #ff9f1c;
+  --accent-teal: #2dd4bf;
+  --text-ivory: #f4efea;
+  --text-muted: #a89f96;
+  --font-sans: "Space Grotesk", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  background-image:
+    radial-gradient(circle at 12% 0%, rgba(255, 159, 28, 0.08), transparent 42%),
+    radial-gradient(circle at 88% 100%, rgba(45, 212, 191, 0.06), transparent 40%),
+    radial-gradient(rgba(244, 239, 234, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px;
+  color: var(--text-ivory);
+  font-family: var(--font-sans);
+}
+
+code,
+pre,
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Custom subtle scrollbars for code & builder panels */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #13110f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b2520;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d352e;
+}

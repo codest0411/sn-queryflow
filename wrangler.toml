@@ -1,0 +1,13 @@
+name = "sn-queryflow"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "out"
+
+# Cloudflare D1 Database Binding for Saved Queries
+# 1. Create database: npx wrangler d1 create sn-queryflow-db
+# 2. Replace database_id below with the ID returned by Wrangler
+# 3. Apply schema: npx wrangler d1 migrations apply sn-queryflow-db --remote
+[[d1_databases]]
+binding = "DB"
+database_name = "sn-queryflow-db"
+database_id = "f5585838-430c-418a-87b9-d29080a9729b"
+migrations_dir = "migrations"
